@@ -1,0 +1,911 @@
+{
+  "updated_at": "2026-03-18T22:36:07Z",
+  "total_shards": 181,
+  "shards": [
+    {
+      "product_id": "NONE",
+      "instasell": null,
+      "instabuy": null
+    },
+    {
+      "product_id": "SHARD_ABYSSAL_LANTERN",
+      "instasell": 81987.8,
+      "instabuy": 159999.4
+    },
+    {
+      "product_id": "SHARD_AERO",
+      "instasell": 144000.2,
+      "instabuy": 182694.3
+    },
+    {
+      "product_id": "SHARD_ALLIGATOR",
+      "instasell": 156226.3,
+      "instabuy": 369391.0
+    },
+    {
+      "product_id": "SHARD_ANANKE",
+      "instasell": 915005.5,
+      "instabuy": 1201170.8
+    },
+    {
+      "product_id": "SHARD_APEX_DRAGON",
+      "instasell": 275176.5,
+      "instabuy": 387096.5
+    },
+    {
+      "product_id": "SHARD_ARACHNE",
+      "instasell": 102885.8,
+      "instabuy": 134047.4
+    },
+    {
+      "product_id": "SHARD_AZURE",
+      "instasell": 2475.0,
+      "instabuy": 3095.4
+    },
+    {
+      "product_id": "SHARD_BAL",
+      "instasell": 242937.5,
+      "instabuy": 284970.3
+    },
+    {
+      "product_id": "SHARD_BAMBLOOM",
+      "instasell": 162925.3,
+      "instabuy": 189999.5
+    },
+    {
+      "product_id": "SHARD_BAMBULEAF",
+      "instasell": 41922.6,
+      "instabuy": 184191.7
+    },
+    {
+      "product_id": "SHARD_BARBARIAN_DUKE_X",
+      "instasell": 159473.6,
+      "instabuy": 171212.6
+    },
+    {
+      "product_id": "SHARD_BASILISK",
+      "instasell": 148940.6,
+      "instabuy": 229998.3
+    },
+    {
+      "product_id": "SHARD_BEACONMITE",
+      "instasell": 210001.4,
+      "instabuy": 240000.0
+    },
+    {
+      "product_id": "SHARD_BEZAL",
+      "instasell": 8919.3,
+      "instabuy": 14433.3
+    },
+    {
+      "product_id": "SHARD_BIRRIES",
+      "instasell": 2693.8,
+      "instabuy": 4435.1
+    },
+    {
+      "product_id": "SHARD_BITBUG",
+      "instasell": 2010839.0,
+      "instabuy": 2359235.1
+    },
+    {
+      "product_id": "SHARD_BLIZZARD",
+      "instasell": 235250.6,
+      "instabuy": 341123.3
+    },
+    {
+      "product_id": "SHARD_BOLT",
+      "instasell": 48443.6,
+      "instabuy": 75000.0
+    },
+    {
+      "product_id": "SHARD_BOREAL_OWL",
+      "instasell": 347329.8,
+      "instabuy": 444419.8
+    },
+    {
+      "product_id": "SHARD_BRAMBLE",
+      "instasell": 75995.1,
+      "instabuy": 106226.4
+    },
+    {
+      "product_id": "SHARD_BRUISER",
+      "instasell": 7806.0,
+      "instabuy": 11513.4
+    },
+    {
+      "product_id": "SHARD_BULLFROG",
+      "instasell": 141000.1,
+      "instabuy": 169999.8
+    },
+    {
+      "product_id": "SHARD_BURNINGSOUL",
+      "instasell": 85805.1,
+      "instabuy": 94073.4
+    },
+    {
+      "product_id": "SHARD_CAIMAN",
+      "instasell": 250314.7,
+      "instabuy": 351238.7
+    },
+    {
+      "product_id": "SHARD_CARROT_KING",
+      "instasell": 136710.2,
+      "instabuy": 288570.8
+    },
+    {
+      "product_id": "SHARD_CASCADE",
+      "instasell": 121216.2,
+      "instabuy": 168982.7
+    },
+    {
+      "product_id": "SHARD_CAVERNSHADE",
+      "instasell": 53040.3,
+      "instabuy": 73999.8
+    },
+    {
+      "product_id": "SHARD_CHAMELEON",
+      "instasell": 1800065.7,
+      "instabuy": 2299999.1
+    },
+    {
+      "product_id": "SHARD_CHILL",
+      "instasell": 5646.9,
+      "instabuy": 10548.5
+    },
+    {
+      "product_id": "SHARD_CINDER_BAT",
+      "instasell": 90003.3,
+      "instabuy": 116198.1
+    },
+    {
+      "product_id": "SHARD_COD",
+      "instasell": 2000.1,
+      "instabuy": 2565.0
+    },
+    {
+      "product_id": "SHARD_CONDOR",
+      "instasell": 336250.0,
+      "instabuy": 552495.1
+    },
+    {
+      "product_id": "SHARD_CORALOT",
+      "instasell": 76340.8,
+      "instabuy": 83565.3
+    },
+    {
+      "product_id": "SHARD_CRETAN_BULL",
+      "instasell": 72543.8,
+      "instabuy": 120851.5
+    },
+    {
+      "product_id": "SHARD_CROCODILE",
+      "instasell": 309493.4,
+      "instabuy": 405601.2
+    },
+    {
+      "product_id": "SHARD_CROPEETLE",
+      "instasell": 412418.6,
+      "instabuy": 445448.3
+    },
+    {
+      "product_id": "SHARD_CROW",
+      "instasell": 140078.2,
+      "instabuy": 164307.1
+    },
+    {
+      "product_id": "SHARD_CRYO",
+      "instasell": 173067.7,
+      "instabuy": 241140.6
+    },
+    {
+      "product_id": "SHARD_CUBOA",
+      "instasell": 200002.8,
+      "instabuy": 399999.5
+    },
+    {
+      "product_id": "SHARD_DAEMON",
+      "instasell": 1260424.2,
+      "instabuy": 1458337.6
+    },
+    {
+      "product_id": "SHARD_DODO",
+      "instasell": 1100000.9,
+      "instabuy": 1308791.1
+    },
+    {
+      "product_id": "SHARD_DRACONIC",
+      "instasell": 166000.3,
+      "instabuy": 327097.5
+    },
+    {
+      "product_id": "SHARD_DRAGONFLY",
+      "instasell": 1290000.1,
+      "instabuy": 3000000.0
+    },
+    {
+      "product_id": "SHARD_DREADWING",
+      "instasell": 49309.9,
+      "instabuy": 90365.7
+    },
+    {
+      "product_id": "SHARD_DROWNED",
+      "instasell": 8602.6,
+      "instabuy": 19399.2
+    },
+    {
+      "product_id": "SHARD_EEL",
+      "instasell": 274277.3,
+      "instabuy": 340058.2
+    },
+    {
+      "product_id": "SHARD_ENDSTONE_PROTECTOR",
+      "instasell": 332415.7,
+      "instabuy": 458999.1
+    },
+    {
+      "product_id": "SHARD_ENT",
+      "instasell": 501.9,
+      "instabuy": 7814.3
+    },
+    {
+      "product_id": "SHARD_ETHERDRAKE",
+      "instasell": 1756474.2,
+      "instabuy": 1887987.5
+    },
+    {
+      "product_id": "SHARD_FALCON",
+      "instasell": 300000.1,
+      "instabuy": 479912.3
+    },
+    {
+      "product_id": "SHARD_FENLORD",
+      "instasell": 161895.6,
+      "instabuy": 186000.0
+    },
+    {
+      "product_id": "SHARD_FIREFLY",
+      "instasell": 215682.8,
+      "instabuy": 264999.7
+    },
+    {
+      "product_id": "SHARD_FIRE_EEL",
+      "instasell": 78000.2,
+      "instabuy": 93379.5
+    },
+    {
+      "product_id": "SHARD_FLAMING_SPIDER",
+      "instasell": 10002.5,
+      "instabuy": 16055.2
+    },
+    {
+      "product_id": "SHARD_FLARE",
+      "instasell": 29000.0,
+      "instabuy": 31292.3
+    },
+    {
+      "product_id": "SHARD_FLASH",
+      "instasell": 43538.5,
+      "instabuy": 54997.4
+    },
+    {
+      "product_id": "SHARD_FUNGLOOM",
+      "instasell": 143010.2,
+      "instabuy": 189999.6
+    },
+    {
+      "product_id": "SHARD_GALAXY_FISH",
+      "instasell": 2798065.3,
+      "instabuy": 3372438.0
+    },
+    {
+      "product_id": "SHARD_GECKO",
+      "instasell": 588514.4,
+      "instabuy": 648532.1
+    },
+    {
+      "product_id": "SHARD_GHOST",
+      "instasell": 13000.3,
+      "instabuy": 14547.0
+    },
+    {
+      "product_id": "SHARD_GLACITE_WALKER",
+      "instasell": 8841.0,
+      "instabuy": 10656.5
+    },
+    {
+      "product_id": "SHARD_GOLDEN_GHOUL",
+      "instasell": 3236.6,
+      "instabuy": 15629.0
+    },
+    {
+      "product_id": "SHARD_GOLDFIN",
+      "instasell": 43643.5,
+      "instabuy": 71883.0
+    },
+    {
+      "product_id": "SHARD_GROVE",
+      "instasell": 141700.2,
+      "instabuy": 174991.6
+    },
+    {
+      "product_id": "SHARD_HARPY",
+      "instasell": 270767.5,
+      "instabuy": 499997.9
+    },
+    {
+      "product_id": "SHARD_HELLWISP",
+      "instasell": 10003.1,
+      "instabuy": 36500.6
+    },
+    {
+      "product_id": "SHARD_HERON",
+      "instasell": 153109.9,
+      "instabuy": 193145.0
+    },
+    {
+      "product_id": "SHARD_HIDEONBOX",
+      "instasell": 1712556.5,
+      "instabuy": 2352138.7
+    },
+    {
+      "product_id": "SHARD_HIDEONCAVE",
+      "instasell": 170000.9,
+      "instabuy": 240000.0
+    },
+    {
+      "product_id": "SHARD_HIDEONDRA",
+      "instasell": 353704.1,
+      "instabuy": 561298.1
+    },
+    {
+      "product_id": "SHARD_HIDEONGEON",
+      "instasell": 1633939.4,
+      "instabuy": 1861584.7
+    },
+    {
+      "product_id": "SHARD_HIDEONGIFT",
+      "instasell": 150003.3,
+      "instabuy": 239997.8
+    },
+    {
+      "product_id": "SHARD_HIDEONLEAF",
+      "instasell": 64669.0,
+      "instabuy": 68161.3
+    },
+    {
+      "product_id": "SHARD_HIDEONRING",
+      "instasell": 958832.9,
+      "instabuy": 1099999.8
+    },
+    {
+      "product_id": "SHARD_HIDEONSACK",
+      "instasell": 890004.1,
+      "instabuy": 929000.0
+    },
+    {
+      "product_id": "SHARD_HUMMINGBIRD",
+      "instasell": 146550.0,
+      "instabuy": 221010.6
+    },
+    {
+      "product_id": "SHARD_IGUANA",
+      "instasell": 459855.8,
+      "instabuy": 647091.4
+    },
+    {
+      "product_id": "SHARD_INFERNO_KOI",
+      "instasell": 167290.9,
+      "instabuy": 205513.8
+    },
+    {
+      "product_id": "SHARD_INVISIBUG",
+      "instasell": 24800.1,
+      "instabuy": 24996.7
+    },
+    {
+      "product_id": "SHARD_JORMUNG",
+      "instasell": 1505178.6,
+      "instabuy": 2099999.3
+    },
+    {
+      "product_id": "SHARD_JOYDIVE",
+      "instasell": 52000.0,
+      "instabuy": 65902.9
+    },
+    {
+      "product_id": "SHARD_KADA_KNIGHT",
+      "instasell": 9741.7,
+      "instabuy": 18582.3
+    },
+    {
+      "product_id": "SHARD_KING_COBRA",
+      "instasell": 159148.5,
+      "instabuy": 332994.6
+    },
+    {
+      "product_id": "SHARD_KING_MINOS",
+      "instasell": 336438.8,
+      "instabuy": 458999.7
+    },
+    {
+      "product_id": "SHARD_KIWI",
+      "instasell": 299528.7,
+      "instabuy": 494995.1
+    },
+    {
+      "product_id": "SHARD_KOMODO_DRAGON",
+      "instasell": 519485.6,
+      "instabuy": 831296.6
+    },
+    {
+      "product_id": "SHARD_KRAKEN",
+      "instasell": 286875.4,
+      "instabuy": 329977.9
+    },
+    {
+      "product_id": "SHARD_LADYBUG",
+      "instasell": 270091.6,
+      "instabuy": 366997.9
+    },
+    {
+      "product_id": "SHARD_LAPIS_CREEPER",
+      "instasell": 75003.8,
+      "instabuy": 166999.1
+    },
+    {
+      "product_id": "SHARD_LAPIS_SKELETON",
+      "instasell": 45400.0,
+      "instabuy": 69899.7
+    },
+    {
+      "product_id": "SHARD_LAPIS_ZOMBIE",
+      "instasell": 9160.3,
+      "instabuy": 10512.9
+    },
+    {
+      "product_id": "SHARD_LAVA_FLAME",
+      "instasell": 30001.7,
+      "instabuy": 36182.1
+    },
+    {
+      "product_id": "SHARD_LEATHERBACK",
+      "instasell": 63651.9,
+      "instabuy": 189995.0
+    },
+    {
+      "product_id": "SHARD_LEVIATHAN",
+      "instasell": 181620.4,
+      "instabuy": 323138.8
+    },
+    {
+      "product_id": "SHARD_LIZARD_KING",
+      "instasell": 121698.7,
+      "instabuy": 194999.4
+    },
+    {
+      "product_id": "SHARD_LORD_JAWBUS",
+      "instasell": 68462.9,
+      "instabuy": 419115.1
+    },
+    {
+      "product_id": "SHARD_LUMISQUID",
+      "instasell": 53568.8,
+      "instabuy": 140623.8
+    },
+    {
+      "product_id": "SHARD_LUNAR_MOTH",
+      "instasell": 750000.0,
+      "instabuy": 939999.9
+    },
+    {
+      "product_id": "SHARD_MAGMA_SLUG",
+      "instasell": 2000.4,
+      "instabuy": 7758.7
+    },
+    {
+      "product_id": "SHARD_MATCHO",
+      "instasell": 64601.2,
+      "instabuy": 88320.5
+    },
+    {
+      "product_id": "SHARD_MEGALITH",
+      "instasell": 181444.5,
+      "instabuy": 246850.7
+    },
+    {
+      "product_id": "SHARD_MIMIC",
+      "instasell": 702623.9,
+      "instabuy": 944988.8
+    },
+    {
+      "product_id": "SHARD_MINER_ZOMBIE",
+      "instasell": 12226.9,
+      "instabuy": 14291.4
+    },
+    {
+      "product_id": "SHARD_MINOTAUR",
+      "instasell": 167480.2,
+      "instabuy": 299987.9
+    },
+    {
+      "product_id": "SHARD_MIST",
+      "instasell": 22019.4,
+      "instabuy": 34855.9
+    },
+    {
+      "product_id": "SHARD_MOCHIBEAR",
+      "instasell": 157401.0,
+      "instabuy": 297749.9
+    },
+    {
+      "product_id": "SHARD_MOLTENFISH",
+      "instasell": 564120.2,
+      "instabuy": 833437.7
+    },
+    {
+      "product_id": "SHARD_MOLTHORN",
+      "instasell": 8000000.5,
+      "instabuy": 9300000.0
+    },
+    {
+      "product_id": "SHARD_MORAY_EEL",
+      "instasell": 311000.0,
+      "instabuy": 329000.0
+    },
+    {
+      "product_id": "SHARD_MOSSYBIT",
+      "instasell": 28401.8,
+      "instabuy": 46938.3
+    },
+    {
+      "product_id": "SHARD_MUDWORM",
+      "instasell": 56505.0,
+      "instabuy": 98906.1
+    },
+    {
+      "product_id": "SHARD_NAGA",
+      "instasell": 221922.1,
+      "instabuy": 314999.6
+    },
+    {
+      "product_id": "SHARD_NEWT",
+      "instasell": 216217.7,
+      "instabuy": 250999.3
+    },
+    {
+      "product_id": "SHARD_NIGHT_SQUID",
+      "instasell": 23770.6,
+      "instabuy": 35203.9
+    },
+    {
+      "product_id": "SHARD_OBSIDIAN_DEFENDER",
+      "instasell": 11003.7,
+      "instabuy": 18997.1
+    },
+    {
+      "product_id": "SHARD_PANDARAI",
+      "instasell": 130659.4,
+      "instabuy": 229999.9
+    },
+    {
+      "product_id": "SHARD_PEST",
+      "instasell": 22000.1,
+      "instabuy": 23464.4
+    },
+    {
+      "product_id": "SHARD_PHANFLARE",
+      "instasell": 43218.0,
+      "instabuy": 53199.7
+    },
+    {
+      "product_id": "SHARD_PHANPYRE",
+      "instasell": 38443.8,
+      "instabuy": 51365.7
+    },
+    {
+      "product_id": "SHARD_PIRANHA",
+      "instasell": 30000.0,
+      "instabuy": 35806.7
+    },
+    {
+      "product_id": "SHARD_POWER_DRAGON",
+      "instasell": 336984.9,
+      "instabuy": 392501.9
+    },
+    {
+      "product_id": "SHARD_PRAYING_MANTIS",
+      "instasell": 75397.9,
+      "instabuy": 84097.9
+    },
+    {
+      "product_id": "SHARD_PRINCE",
+      "instasell": 122442.0,
+      "instabuy": 187789.5
+    },
+    {
+      "product_id": "SHARD_PYTHON",
+      "instasell": 157900.3,
+      "instabuy": 299998.9
+    },
+    {
+      "product_id": "SHARD_QUAKE",
+      "instasell": 56110.0,
+      "instabuy": 79528.2
+    },
+    {
+      "product_id": "SHARD_QUARTZFANG",
+      "instasell": 119977.1,
+      "instabuy": 190937.6
+    },
+    {
+      "product_id": "SHARD_RAIN_SLIME",
+      "instasell": 11911.1,
+      "instabuy": 16487.1
+    },
+    {
+      "product_id": "SHARD_RANA",
+      "instasell": 31511.4,
+      "instabuy": 79999.5
+    },
+    {
+      "product_id": "SHARD_REVENANT",
+      "instasell": 79250.3,
+      "instabuy": 98013.8
+    },
+    {
+      "product_id": "SHARD_SALAMANDER",
+      "instasell": 163501.4,
+      "instabuy": 229999.3
+    },
+    {
+      "product_id": "SHARD_SALMON",
+      "instasell": 3802.4,
+      "instabuy": 6461.3
+    },
+    {
+      "product_id": "SHARD_SCARF",
+      "instasell": 412721.8,
+      "instabuy": 455114.2
+    },
+    {
+      "product_id": "SHARD_SEAGULL",
+      "instasell": 120514.6,
+      "instabuy": 188923.9
+    },
+    {
+      "product_id": "SHARD_SEA_EMPEROR",
+      "instasell": 142300.1,
+      "instabuy": 199999.3
+    },
+    {
+      "product_id": "SHARD_SEA_SERPENT",
+      "instasell": 324606.7,
+      "instabuy": 339000.0
+    },
+    {
+      "product_id": "SHARD_SEER",
+      "instasell": 7365.5,
+      "instabuy": 14732.5
+    },
+    {
+      "product_id": "SHARD_SHELLWISE",
+      "instasell": 80669.9,
+      "instabuy": 93157.0
+    },
+    {
+      "product_id": "SHARD_SHINYFISH",
+      "instasell": 177972.4,
+      "instabuy": 209989.3
+    },
+    {
+      "product_id": "SHARD_SILENTDEPTH",
+      "instasell": 225862.5,
+      "instabuy": 337223.9
+    },
+    {
+      "product_id": "SHARD_SKELETOR",
+      "instasell": 167752.9,
+      "instabuy": 187154.3
+    },
+    {
+      "product_id": "SHARD_SNOWFIN",
+      "instasell": 200000.1,
+      "instabuy": 364024.4
+    },
+    {
+      "product_id": "SHARD_SOUL_OF_THE_ALPHA",
+      "instasell": 10013.6,
+      "instabuy": 24991.5
+    },
+    {
+      "product_id": "SHARD_SPARROW",
+      "instasell": 126854.3,
+      "instabuy": 163862.1
+    },
+    {
+      "product_id": "SHARD_SPHINX",
+      "instasell": 56799.6,
+      "instabuy": 324283.4
+    },
+    {
+      "product_id": "SHARD_SPIKE",
+      "instasell": 15000.5,
+      "instabuy": 61855.8
+    },
+    {
+      "product_id": "SHARD_STALAGMIGHT",
+      "instasell": 467180.1,
+      "instabuy": 573433.1
+    },
+    {
+      "product_id": "SHARD_STARBORN",
+      "instasell": 7065491.5,
+      "instabuy": 7900000.0
+    },
+    {
+      "product_id": "SHARD_STAR_SENTRY",
+      "instasell": 23791.9,
+      "instabuy": 35925.5
+    },
+    {
+      "product_id": "SHARD_STRIDER_SURFER",
+      "instasell": 4000.4,
+      "instabuy": 9037.4
+    },
+    {
+      "product_id": "SHARD_SUN_FISH",
+      "instasell": 333025.7,
+      "instabuy": 661997.0
+    },
+    {
+      "product_id": "SHARD_SYCOPHANT",
+      "instasell": 19226.8,
+      "instabuy": 22426.6
+    },
+    {
+      "product_id": "SHARD_SYLVAN",
+      "instasell": 92196.0,
+      "instabuy": 112496.7
+    },
+    {
+      "product_id": "SHARD_TADGANG",
+      "instasell": 28806.6,
+      "instabuy": 39483.1
+    },
+    {
+      "product_id": "SHARD_TANK_ZOMBIE",
+      "instasell": 32936.8,
+      "instabuy": 41682.6
+    },
+    {
+      "product_id": "SHARD_TAURUS",
+      "instasell": 52488.5,
+      "instabuy": 79784.0
+    },
+    {
+      "product_id": "SHARD_TEMPEST",
+      "instasell": 146697.0,
+      "instabuy": 279998.9
+    },
+    {
+      "product_id": "SHARD_TENEBRIS",
+      "instasell": 374301.4,
+      "instabuy": 598124.0
+    },
+    {
+      "product_id": "SHARD_TERMITE",
+      "instasell": 93301.6,
+      "instabuy": 103598.5
+    },
+    {
+      "product_id": "SHARD_TERRA",
+      "instasell": 227500.0,
+      "instabuy": 266999.7
+    },
+    {
+      "product_id": "SHARD_THORN",
+      "instasell": 120726.4,
+      "instabuy": 176554.1
+    },
+    {
+      "product_id": "SHARD_THYST",
+      "instasell": 18143.1,
+      "instabuy": 27999.3
+    },
+    {
+      "product_id": "SHARD_TIAMAT",
+      "instasell": 209902.7,
+      "instabuy": 276999.7
+    },
+    {
+      "product_id": "SHARD_TIDE",
+      "instasell": 35434.4,
+      "instabuy": 65821.6
+    },
+    {
+      "product_id": "SHARD_TITANOBOA",
+      "instasell": 308532.9,
+      "instabuy": 381851.3
+    },
+    {
+      "product_id": "SHARD_TOAD",
+      "instasell": 21874.7,
+      "instabuy": 113490.7
+    },
+    {
+      "product_id": "SHARD_TORTOISE",
+      "instasell": 150002.0,
+      "instabuy": 266103.0
+    },
+    {
+      "product_id": "SHARD_TOUCAN",
+      "instasell": 242791.3,
+      "instabuy": 499966.3
+    },
+    {
+      "product_id": "SHARD_TROGLOBYTE",
+      "instasell": 55000.4,
+      "instabuy": 71997.9
+    },
+    {
+      "product_id": "SHARD_VERDANT",
+      "instasell": 2000.1,
+      "instabuy": 2682.0
+    },
+    {
+      "product_id": "SHARD_VIPER",
+      "instasell": 152700.8,
+      "instabuy": 405867.5
+    },
+    {
+      "product_id": "SHARD_VORACIOUS_SPIDER",
+      "instasell": 4418.3,
+      "instabuy": 11077.5
+    },
+    {
+      "product_id": "SHARD_WARTYBUG",
+      "instasell": 2050001.2,
+      "instabuy": 2750039.3
+    },
+    {
+      "product_id": "SHARD_WATER_HYDRA",
+      "instasell": 168471.3,
+      "instabuy": 219151.7
+    },
+    {
+      "product_id": "SHARD_WITHER",
+      "instasell": 600206.1,
+      "instabuy": 728149.4
+    },
+    {
+      "product_id": "SHARD_WITHER_SPECTER",
+      "instasell": 10000.4,
+      "instabuy": 16063.9
+    },
+    {
+      "product_id": "SHARD_WYVERN",
+      "instasell": 516000.0,
+      "instabuy": 549000.0
+    },
+    {
+      "product_id": "SHARD_XYZ",
+      "instasell": 49584.5,
+      "instabuy": 59604.5
+    },
+    {
+      "product_id": "SHARD_YOG",
+      "instasell": 19490.8,
+      "instabuy": 29346.3
+    },
+    {
+      "product_id": "SHARD_ZEALOT",
+      "instasell": 9669.7,
+      "instabuy": 12290.4
+    },
+    {
+      "product_id": "SHARD_ZOMBIE_SOLDIER",
+      "instasell": 8952.9,
+      "instabuy": 11406.8
+    }
+  ]
+}
